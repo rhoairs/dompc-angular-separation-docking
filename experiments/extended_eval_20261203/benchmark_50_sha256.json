@@ -1,0 +1,23 @@
+{
+  "file": "benchmark_50.json",
+  "sha256": "445e62f64f206d679e4a8a33669112ded7fc3301b231ac29e398c7e6c8ffedcf",
+  "seed": 20261203,
+  "original_sha256": "03b744959191a4597b8ec0072244c5fed2bf49cf125ebfc952e273dbc4b68f84",
+  "precheck_sha256": "2443e3cd440772a86ea64bc86c8e8ffe235f2bfc07aff88daf1b22afb8ef8957",
+  "geometry_sha256": "3d2609ea6b44b0349e0d1145295c57f4a7c80a7c333ec696fdb9d64745829c97",
+  "hybrid_sha256": "12896c95ef2368ca2bdee0902b70a8d76020e4139a14081c77e8d83ea76f84c4",
+  "source_trajectory_sha256": "003f0e4a3ab296b820e52b5434578f3a6a048b741043a6b6bbbb7d8acb8b4e11",
+  "new_draws_per_group": {
+    "A": 8,
+    "B": 8,
+    "C": 7,
+    "D": 7
+  },
+  "new_placement_quotas": {
+    "A_side": 5,
+    "A_axis": 3,
+    "D_side": 4,
+    "D_axis": 3
+  },
+  "protocol": "Unchanged certification on continuous swept rectangle clearance. First feasible draw per frozen group and placement quota. The historical certificate is independent of controller outcomes."
+}

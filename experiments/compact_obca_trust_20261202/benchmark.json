@@ -1,0 +1,952 @@
+[
+  {
+    "group": "A",
+    "id": "A01",
+    "scale": 1.0,
+    "mirror": false,
+    "goal": [
+      10.07553388864515,
+      3.766335573537601,
+      0.6707963267948956
+    ],
+    "obstacles": [
+      [
+        [
+          12.544403144714739,
+          3.6330168343866562
+        ],
+        [
+          12.76510433215538,
+          3.7839651567801806
+        ],
+        [
+          12.60309107641983,
+          4.02084435725743
+        ],
+        [
+          12.382389888979189,
+          3.8698960348639058
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.09060061605206346,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.25934079541669447,
+      "prefix_obstacle_m": 9.345946269014293,
+      "local_wall_m": 0.09060061605206346,
+      "local_obstacle_m": 0.3118442510494932,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5999999999999995,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "A",
+    "id": "A02",
+    "scale": 1.0,
+    "mirror": false,
+    "goal": [
+      10.07553388864515,
+      3.766335573537601,
+      0.6707963267948956
+    ],
+    "obstacles": [
+      [
+        [
+          12.202018238090446,
+          3.411329056957987
+        ],
+        [
+          12.375695020436341,
+          3.568680295617031
+        ],
+        [
+          12.154733018488379,
+          3.8125676005157505
+        ],
+        [
+          11.981056236142484,
+          3.6552163618567066
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.09060061605206346,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.25934079541669447,
+      "prefix_obstacle_m": 9.65949575551297,
+      "local_wall_m": 0.09060061605206346,
+      "local_obstacle_m": 0.21523737631882509,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5999999999999995,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "A",
+    "id": "A03",
+    "scale": 1.0,
+    "mirror": false,
+    "goal": [
+      10.07553388864515,
+      3.766335573537601,
+      0.6707963267948956
+    ],
+    "obstacles": [
+      [
+        [
+          10.945337962096088,
+          6.433188287897966
+        ],
+        [
+          11.158967432323012,
+          6.621366402559532
+        ],
+        [
+          10.881081989441208,
+          6.936836243743663
+        ],
+        [
+          10.667452519214285,
+          6.748658129082098
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.14682574818596736,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.25934079541669447,
+      "prefix_obstacle_m": 6.957958283045686,
+      "local_wall_m": 0.14682574818596736,
+      "local_obstacle_m": 0.2865821800782293,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5999999999999995,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 2
+  },
+  {
+    "group": "A",
+    "id": "A04",
+    "scale": 1.0,
+    "mirror": false,
+    "goal": [
+      10.07553388864515,
+      3.766335573537601,
+      0.6707963267948956
+    ],
+    "obstacles": [
+      [
+        [
+          13.198916652296306,
+          5.998198512107255
+        ],
+        [
+          13.433482279878305,
+          6.206448875423389
+        ],
+        [
+          13.214021830362944,
+          6.45364113598071
+        ],
+        [
+          12.979456202780945,
+          6.245390772664576
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.09060061605206346,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.25934079541669447,
+      "prefix_obstacle_m": 6.837615220088363,
+      "local_wall_m": 0.09060061605206346,
+      "local_obstacle_m": 0.13172717780806745,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5999999999999995,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 34
+  },
+  {
+    "group": "A",
+    "id": "A05",
+    "scale": 1.0,
+    "mirror": false,
+    "goal": [
+      10.07553388864515,
+      3.766335573537601,
+      0.6707963267948956
+    ],
+    "obstacles": [
+      [
+        [
+          13.167935813204581,
+          6.087192306322404
+        ],
+        [
+          13.343814414044036,
+          6.184742245479477
+        ],
+        [
+          13.148841561411652,
+          6.536270424983984
+        ],
+        [
+          12.972962960572197,
+          6.438720485826911
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.09060061605206346,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.25934079541669447,
+      "prefix_obstacle_m": 6.773678655570414,
+      "local_wall_m": 0.09060061605206346,
+      "local_obstacle_m": 0.18103058492558147,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5999999999999995,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 3
+  },
+  {
+    "group": "B",
+    "id": "B01",
+    "scale": 1.0,
+    "mirror": false,
+    "goal": [
+      10.522256141684752,
+      3.203394855407144,
+      0.3504987697938782
+    ],
+    "obstacles": [
+      [
+        [
+          11.085875444315018,
+          5.257100782862073
+        ],
+        [
+          11.512246694200826,
+          5.374523471700467
+        ],
+        [
+          11.430864225052463,
+          5.670029778299664
+        ],
+        [
+          11.004492975166656,
+          5.5526070894612705
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.12895705729896384,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.25934079541669447,
+      "prefix_obstacle_m": 8.04229808021282,
+      "local_wall_m": 0.2791280321231521,
+      "local_obstacle_m": 0.12895705729896384,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5999999999999995,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "B",
+    "id": "B02",
+    "scale": 1.0,
+    "mirror": false,
+    "goal": [
+      9.66978945954532,
+      4.277637750093024,
+      0.7271452632412579
+    ],
+    "obstacles": [
+      [
+        [
+          9.337926100926094,
+          5.677973512709511
+        ],
+        [
+          9.539588859612065,
+          6.032349990963697
+        ],
+        [
+          9.334627837048995,
+          6.148985850761139
+        ],
+        [
+          9.132965078363023,
+          5.794609372506953
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.09064217665797003,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.25934079541669447,
+      "prefix_obstacle_m": 8.250307997347367,
+      "local_wall_m": 0.09064217665797003,
+      "local_obstacle_m": 0.10605276320179842,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5999999999999995,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "B",
+    "id": "B03",
+    "scale": 1.0,
+    "mirror": false,
+    "goal": [
+      9.462313623191713,
+      4.5390901302171525,
+      0.4604589061773382
+    ],
+    "obstacles": [
+      [
+        [
+          10.119664363978448,
+          6.37991297492148
+        ],
+        [
+          10.419072900579932,
+          6.42153229255455
+        ],
+        [
+          10.386344902517433,
+          6.656976854432777
+        ],
+        [
+          10.086936365915948,
+          6.615357536799706
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.14100975837857685,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.25934079541669447,
+      "prefix_obstacle_m": 7.377796355516328,
+      "local_wall_m": 0.1481465296045886,
+      "local_obstacle_m": 0.14100975837857685,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5999999999999995,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "B",
+    "id": "B04",
+    "scale": 1.0,
+    "mirror": false,
+    "goal": [
+      9.642953844304092,
+      4.311454871162278,
+      0.5398916226310262
+    ],
+    "obstacles": [
+      [
+        [
+          11.839966664815286,
+          3.9101926591790805
+        ],
+        [
+          12.016653744370625,
+          4.126689987669989
+        ],
+        [
+          11.839008041272248,
+          4.271669607948884
+        ],
+        [
+          11.662320961716908,
+          4.055172279457976
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.12199457516479198,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.25934079541669447,
+      "prefix_obstacle_m": 9.294017103862824,
+      "local_wall_m": 0.20309980826941051,
+      "local_obstacle_m": 0.12199457516479198,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5999999999999995,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "B",
+    "id": "B05",
+    "scale": 1.0,
+    "mirror": false,
+    "goal": [
+      9.922968158257879,
+      3.958592532401691,
+      0.7338771011422317
+    ],
+    "obstacles": [
+      [
+        [
+          13.038458176885147,
+          4.5884334391427455
+        ],
+        [
+          13.1602631679709,
+          4.824379853852147
+        ],
+        [
+          12.788627072593496,
+          5.016233293711961
+        ],
+        [
+          12.666822081507743,
+          4.78028687900256
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.09065606680399238,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.25934079541669447,
+      "prefix_obstacle_m": 8.335495743932595,
+      "local_wall_m": 0.09065606680399238,
+      "local_obstacle_m": 0.09290220297795754,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5999999999999995,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "C",
+    "id": "C01",
+    "scale": 1.0,
+    "mirror": false,
+    "goal": [
+      10.07553388864515,
+      3.766335573537601,
+      0.6707963267948956
+    ],
+    "obstacles": [
+      [
+        [
+          8.9366672947511,
+          4.707910359955272
+        ],
+        [
+          9.265417939919676,
+          4.936293271070692
+        ],
+        [
+          9.102928838915204,
+          5.170191667965569
+        ],
+        [
+          8.774178193746629,
+          4.941808756850149
+        ]
+      ],
+      [
+        [
+          11.553054619366083,
+          2.617844102463885
+        ],
+        [
+          11.775781259317567,
+          2.840030444486344
+        ],
+        [
+          11.560341855140816,
+          3.055993739838616
+        ],
+        [
+          11.337615215189333,
+          2.8338073978161575
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.09066862361887573,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.25934079541669447,
+      "prefix_obstacle_m": 7.817284329372215,
+      "local_wall_m": 0.09066862361887573,
+      "local_obstacle_m": 0.09487568049301419,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5999999999999995,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "C",
+    "id": "C02",
+    "scale": 1.0,
+    "mirror": false,
+    "goal": [
+      10.07553388864515,
+      3.766335573537601,
+      0.6707963267948956
+    ],
+    "obstacles": [
+      [
+        [
+          11.270009494806658,
+          6.2727487411256755
+        ],
+        [
+          11.454357212599488,
+          6.489345830102725
+        ],
+        [
+          11.157416380292148,
+          6.742074825741084
+        ],
+        [
+          10.973068662499317,
+          6.525477736764034
+        ]
+      ],
+      [
+        [
+          11.85786084297122,
+          3.0326894062833363
+        ],
+        [
+          12.018297930881744,
+          3.2404965400048327
+        ],
+        [
+          11.728601452126007,
+          3.4641561353091657
+        ],
+        [
+          11.568164364215484,
+          3.2563490015876693
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.14682574818596736,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.25934079541669447,
+      "prefix_obstacle_m": 7.0728009876242215,
+      "local_wall_m": 0.14682574818596736,
+      "local_obstacle_m": 0.17984338536537428,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5999999999999995,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "C",
+    "id": "C03",
+    "scale": 1.0,
+    "mirror": false,
+    "goal": [
+      10.07553388864515,
+      3.766335573537601,
+      0.6707963267948956
+    ],
+    "obstacles": [
+      [
+        [
+          10.59786159650274,
+          6.056651695780934
+        ],
+        [
+          10.817446857642901,
+          6.368143927350812
+        ],
+        [
+          10.495432968526016,
+          6.595146390866912
+        ],
+        [
+          10.275847707385855,
+          6.283654159297034
+        ]
+      ],
+      [
+        [
+          11.277343837055277,
+          2.3909191368274225
+        ],
+        [
+          11.50881265859648,
+          2.5089933243437925
+        ],
+        [
+          11.347408633841496,
+          2.825404558567726
+        ],
+        [
+          11.115939812300294,
+          2.707330371051356
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.136758497064189,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.25934079541669447,
+      "prefix_obstacle_m": 7.400424089116483,
+      "local_wall_m": 0.14691965722709086,
+      "local_obstacle_m": 0.136758497064189,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5999999999999995,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "C",
+    "id": "C04",
+    "scale": 1.0,
+    "mirror": false,
+    "goal": [
+      10.07553388864515,
+      3.766335573537601,
+      0.6707963267948956
+    ],
+    "obstacles": [
+      [
+        [
+          8.392674053085933,
+          4.091990990033989
+        ],
+        [
+          8.678448245699025,
+          4.2961171873539
+        ],
+        [
+          8.45941101439876,
+          4.602766646114646
+        ],
+        [
+          8.173636821785669,
+          4.398640448794735
+        ]
+      ],
+      [
+        [
+          13.404087533192348,
+          4.342390695652488
+        ],
+        [
+          13.608413262131409,
+          4.576332887514276
+        ],
+        [
+          13.30376091341819,
+          4.842417054412231
+        ],
+        [
+          13.099435184479129,
+          4.608474862550443
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.09058222139520655,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.25934079541669447,
+      "prefix_obstacle_m": 7.162624077877331,
+      "local_wall_m": 0.09058222139520655,
+      "local_obstacle_m": 0.1047205094224376,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5999999999999995,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "C",
+    "id": "C05",
+    "scale": 1.0,
+    "mirror": false,
+    "goal": [
+      10.07553388864515,
+      3.766335573537601,
+      0.6707963267948956
+    ],
+    "obstacles": [
+      [
+        [
+          11.170080162090901,
+          6.356540031267212
+        ],
+        [
+          11.29884292609949,
+          6.562237611141176
+        ],
+        [
+          10.959391794840887,
+          6.774727548715944
+        ],
+        [
+          10.830629030832299,
+          6.5690299688419795
+        ]
+      ],
+      [
+        [
+          11.640827030123988,
+          2.823465468445296
+        ],
+        [
+          11.878183132410674,
+          3.169710895151264
+        ],
+        [
+          11.71132991421831,
+          3.2840911193202937
+        ],
+        [
+          11.473973811931623,
+          2.9378456926143257
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.14682574818596736,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.25934079541669447,
+      "prefix_obstacle_m": 7.092044240335868,
+      "local_wall_m": 0.14682574818596736,
+      "local_obstacle_m": 0.3075964270643936,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5999999999999995,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "D",
+    "id": "D01",
+    "scale": 1.159,
+    "mirror": true,
+    "goal": [
+      -11.67754377693973,
+      4.3651829297300795,
+      2.4707963267948974
+    ],
+    "obstacles": [
+      [
+        [
+          -13.825548153528612,
+          4.368802841633455
+        ],
+        [
+          -13.999328358205656,
+          4.543080612491707
+        ],
+        [
+          -14.151614071619417,
+          4.391229677538233
+        ],
+        [
+          -13.977833866942373,
+          4.216951906679981
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.10356919732696988,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.4702139574067888,
+      "prefix_obstacle_m": 11.225630979757565,
+      "local_wall_m": 0.10356919732696988,
+      "local_obstacle_m": 0.14988012830687764,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5332432486783546,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "D",
+    "id": "D02",
+    "scale": 1.13,
+    "mirror": false,
+    "goal": [
+      11.385353294169018,
+      4.255959198097489,
+      0.6707963267948956
+    ],
+    "obstacles": [
+      [
+        [
+          13.771867500684257,
+          3.788839883777752
+        ],
+        [
+          14.14311952350748,
+          3.961794246244482
+        ],
+        [
+          13.984211143291533,
+          4.302896122816573
+        ],
+        [
+          13.612959120468311,
+          4.129941760349844
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.12204584927639667,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.4412147454380087,
+      "prefix_obstacle_m": 10.963157322728785,
+      "local_wall_m": 0.12204584927639667,
+      "local_obstacle_m": 0.14952935218607813,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.544403172614717,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "D",
+    "id": "D03",
+    "scale": 1.15,
+    "mirror": true,
+    "goal": [
+      -11.586863971941922,
+      4.331285909568241,
+      2.4707963267948974
+    ],
+    "obstacles": [
+      [
+        [
+          -13.6856189447851,
+          4.097746132075511
+        ],
+        [
+          -13.901131786744084,
+          4.175989698839539
+        ],
+        [
+          -14.005091755629442,
+          3.8896440058828192
+        ],
+        [
+          -13.789578913670457,
+          3.811400439118792
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.09997611640707446,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.46182043763158387,
+      "prefix_obstacle_m": 11.45080201955727,
+      "local_wall_m": 0.09997611640707446,
+      "local_obstacle_m": 0.10325900355409239,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5366622228726977,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "D",
+    "id": "D04",
+    "scale": 1.21,
+    "mirror": false,
+    "goal": [
+      12.191396005260632,
+      4.557266043980498,
+      0.6707963267948956
+    ],
+    "obstacles": [
+      [
+        [
+          15.44308315649403,
+          6.812977526239031
+        ],
+        [
+          15.594826425016747,
+          6.997598981058502
+        ],
+        [
+          15.25698721654275,
+          7.275274323716266
+        ],
+        [
+          15.105243948020034,
+          7.090652868896795
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.12969048395555563,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.5369932126507171,
+      "prefix_obstacle_m": 9.142911590255695,
+      "local_wall_m": 0.12969048395555563,
+      "local_obstacle_m": 0.17327544319286162,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5145914563676481,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  },
+  {
+    "group": "D",
+    "id": "D05",
+    "scale": 1.135,
+    "mirror": true,
+    "goal": [
+      -11.435730963612246,
+      4.274790875965177,
+      2.4707963267948974
+    ],
+    "obstacles": [
+      [
+        [
+          -14.386408778422645,
+          6.688337494925574
+        ],
+        [
+          -14.687380731010046,
+          6.926188222868429
+        ],
+        [
+          -14.866901161545293,
+          6.699026359733389
+        ],
+        [
+          -14.565929208957892,
+          6.461175631790534
+        ]
+      ]
+    ],
+    "precheck": {
+      "clearance_lower_bound_m": 0.1270485490915366,
+      "prefix_span_s": 39.0,
+      "prefix_wall_m": 0.4430014396555863,
+      "prefix_obstacle_m": 8.333331155946658,
+      "local_wall_m": 0.16289993255996674,
+      "local_obstacle_m": 0.1270485490915366,
+      "max_steer_rad": 0.6,
+      "max_prefix_steer_rad": 0.5424491608307043,
+      "speed_profile": "piecewise arcs may be traversed from rest to rest with bounded acceleration and steer-rate; stop to change steering at primitive boundaries"
+    },
+    "draw": 1
+  }
+]

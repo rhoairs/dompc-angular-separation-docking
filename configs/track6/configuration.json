@@ -1,0 +1,173 @@
+{
+  "baseline": -1,
+  "track": 6,
+  "dt_s": 0.01,
+  "sim_params": {
+    "sim_delta_t": 0.01,
+    "offset": 0,
+    "phi_rot_deg": 0,
+    "model_errors": false,
+    "runtime_model_errors": false,
+    "pose_goal_tol": {
+      "s": 0.05,
+      "n": 0.05,
+      "yaw": 2.0
+    },
+    "n_min": -4.0,
+    "n_max": 4.0,
+    "v_max": 10.0,
+    "track_switch": 6,
+    "ignore_goal": false,
+    "baseline": -1
+  },
+  "controller_params": {
+    "vehicle": {
+      "width": 2.069,
+      "wb": 2.875,
+      "delta_max": 0.6,
+      "lf": 3.6775,
+      "lb": 0.8027184009552002,
+      "dead_time_gas": 0.18,
+      "dead_time_brake": 0.18,
+      "dead_time_steer": 0.18
+    },
+    "solver": {
+      "q_desc": "[x, y, phi, v, delta, theta]",
+      "q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q_e": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q_N": [
+        10000.0,
+        10000.0,
+        10000.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "r_desc": "[a, deltadot, thetadot]",
+      "r": [
+        1000.0,
+        100.0,
+        -100.0
+      ],
+      "r_e": [
+        1000.0,
+        100.0,
+        -100.0
+      ],
+      "r_goal": [
+        1000.0,
+        100.0,
+        0.0
+      ],
+      "q_frenet_desc": "[e_lag, e_cont, e_phi]",
+      "q_frenet": [
+        1000.0,
+        1.0,
+        0.0
+      ],
+      "q_frenet_e": [
+        1000.0,
+        100.0,
+        10.0
+      ],
+      "q_frenet_N": [
+        1000.0,
+        0.0,
+        1000.0
+      ],
+      "q_frenet_goal": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "q_frenet_outside": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q_lat_desc": "[alat]",
+      "q_lat": 100.0,
+      "q_v_viol": 100.0,
+      "q_right": 0.0,
+      "q_bound": 1000.0,
+      "bound_dist": 2.0,
+      "bound_dist_e": 0.0,
+      "q_v_prox": 20.0,
+      "v_prox_bound_dist": 2.5,
+      "ego_sig_center": 10.0,
+      "ego_sig_steepness": 1.0,
+      "sig_center": 10.0,
+      "sig_steepness": 1.0,
+      "along_max": 5.0,
+      "ddelta_max": 1.0,
+      "alat_max": 2.0
+    },
+    "mode": {
+      "mpc_dead_time_comp": true,
+      "is_trajectory_planner": false
+    },
+    "general": {
+      "switch_dist_idx": 1,
+      "max_dist_prox2goal": 10.0,
+      "max_dist_final_coord": 5.0,
+      "v_diff_max": 10.0,
+      "cart_diff_max": 1.0,
+      "v_max_reverse": 10.0,
+      "init_acc": 0.5,
+      "obs_max_n": 4.0,
+      "s_safety": 2.0
+    },
+    "t_params_set": 762.981863786,
+    "delta_t_set_params": 0.1
+  },
+  "solver_horizon_s": 7.0,
+  "solver_intervals": 70,
+  "goal_pose": [
+    10.07553388864515,
+    3.766335573537601,
+    0.6707963267948956
+  ],
+  "max_sim_time_s": 150.0,
+  "termination": "pose within original tolerance and abs(v)<0.05 m/s for 1 s, then 2 s observation; or timeout",
+  "ui_change": "10000x10000 request capped to 1280x800; original GUI and its cadence retained",
+  "clock_policy": "Original wall-time parameter/violation timers retained; no clock monkeypatch or pacing",
+  "source_sha256": {
+    "ros2/scripts/sim_params.py": "8cad6b3864bd8e8fe90d6cbeb0609ec45cccc70f0fd4acd25bc0556191be0a5a",
+    "ros2/scripts/sim_vehicle.py": "d21e35492378fe63ced8c2b1c11249537c645afeda07962933373e09ce3ec945",
+    "ros2/scripts/path_modifications.py": "64d7e4c97aa910524518de5eb1ffac75405704ca1c5aebd1e5c337a0753ef5d1",
+    "ros2/scripts/simulation.py": "6dcc4d266e0c196b259eb514605676b2f8eca391108841f477fbfa76ccee52c7",
+    "library/corridor_planning_lib/dead_time_comp.py": "1a25b9a868aa483b2fea2f9c9c4bab19d4f5865a9e95247a1ba379d6d2521c64",
+    "library/corridor_planning_lib/__init__.py": "3a24e5be5fab12f81bc4dfe7a87dba256f19132fb1e9b63e33c3a239f25afabf",
+    "library/corridor_planning_lib/visualization.py": "731ddb06146b0ffcb7ad633e4f6493bf071570eaf38ebdeadaf2a5d1970ed4f5",
+    "library/corridor_planning_lib/transforms.py": "d6d54e5866c111c5186932475c632e8136e328aecc6069342aeb2c8a4843a1de",
+    "library/corridor_planning_lib/util.py": "5af159c36fb7b87bf99674d10507342643a980531afda2eaf5f55e4421b0233b",
+    "library/corridor_planning_lib/datasaver.py": "e363796968a599cfee55fb0b2acabe7854693c85251ce51545436576be9f6236",
+    "library/corridor_planning_lib/param_setter.py": "57e4623272edb0745be5323613009b3b4c2be033593c629045e084e817bbab0a",
+    "library/corridor_planning_lib/history.py": "21fcb73d4ca0ce67034c2acba6e604ce88164802f618380a51df25a3583f7cce",
+    "library/corridor_planning_lib/references.py": "13ac1536af027872e8f008da571cca6fcd257a3a7486687db6f13061b31f7787",
+    "library/corridor_planning_lib/corridor_planner.py": "afbea38fb6129cf6f450d3407084c332a2933dca50eccafd82e96959a5f04d9b",
+    "library/corridor_planning_lib/data_structures.py": "e7d68ef0065df340095b5f466571002615df1931828ed9beeab7d066b2b3db43",
+    "library/corridor_planning_lib/params.py": "6333ac9b4a508ddaa34343aaff019fa446946b399f19fc85c5a3dc53bf1723d3",
+    "library/corridor_planning_lib/violations.py": "d7c1b6573b02930147c214c01c4e450ff417ef1c279404291efee1e5472b8ad0",
+    "library/corridor_planning_lib/mpc/file_checker.py": "601a6f94fdd5d0630e97ed672efc3efd7d334659d2d9750aabd4a0944a93b9cf",
+    "library/corridor_planning_lib/mpc/real_vehicle_settings.py": "996ccc8375e2602a85f0050af0d4d34c56889a59551cd08cb5aa6382fe5931f5",
+    "library/corridor_planning_lib/mpc/ocp_settings.py": "02ccddadfaa3ebe61ea97ed0301520906c9168443a437fe1d72ac074a181cfe9",
+    "library/corridor_planning_lib/mpc/integrator_settings.py": "47d6c8a912a15a09407cb8d4c256d3da06e188b3ba79edc2afbc497e11e69e0a",
+    "library/corridor_planning_lib/mpc/install.py": "060e17acc175100f2d071e3b6f0316805f77774a358b712f424095cdefc1a5d9",
+    "library/corridor_planning_lib/controllers/pure_pursuit.py": "d2e1a353eb45a344bbb61d9484f964fa4f2bbf64dbc5c618869e702b71002597"
+  }
+}

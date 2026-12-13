@@ -1,0 +1,26 @@
+{
+  "manifests": {
+    "regression.json": "4616d35acbf19d55e3d28df18cf7236ad05092ccb946587fa8fcb6deb0360403",
+    "benchmark.json": "03b744959191a4597b8ec0072244c5fed2bf49cf125ebfc952e273dbc4b68f84"
+  },
+  "sources": {
+    "run_obca.py": "3b74459407cd85f72d7bddd4a1ce2deec029ad3de75e95d3fb255dcbf5b34d44",
+    "compact_model.py": "fddb77a31fa895844771defdb5d5ddb3c32d60e1f154acc1400e944667c16d95",
+    "local_search.py": "375b00fd4cdb42d0f56226c7d49e6943dbe8d9760574700faf0bf82021b63ade",
+    "obca_geometry.py": "e73b40fc2a14fa949437602a1df9c204bd40d3420e565eb46d985ce494a70f91",
+    "obca_reeds_shepp.py": "395ed08cc2266b96c18349379daa97f56307d32fbeec844b14b43a045a679540",
+    "local_walls.py": "9f2337b86ce4191127baa0a0bd8f560a593102461a26d0934dd066b663e5df59",
+    "run_protocol.py": "f3c0125ff7649294635485e7cbf86b49d29a70355e3703f88f6cd37acbf7251b"
+  },
+  "gate_cases": [
+    "development_1",
+    "development_2",
+    "A04",
+    "B05",
+    "C04",
+    "D04"
+  ],
+  "p95_limit_ms": 15,
+  "min_pooled_status0": 0.999,
+  "previous_runner_sha": "2466af3ffe96832884121f3c469a1f4919ec228bdd412e1da357a3e950ecade0"
+}

@@ -1,0 +1,62 @@
+{
+  "name": "rl_pretrain_20261030",
+  "official_commit": "0a4e88fe28b04c3e6b276bd53ee80e6829e16709",
+  "base_image": "dynamic_objective_mpc:repro-0a4e88f-20261018",
+  "rl_image": "dynamic_objective_mpc:rl-pretrain-20261030",
+  "plant_dt_s": 0.01,
+  "mpc_horizon_s": 7,
+  "mpc_intervals": 70,
+  "parameter_refresh_s": 0.1,
+  "action_period_s": 0.5,
+  "action_bounds": {
+    "beta_m": [
+      1.5,
+      18.0
+    ],
+    "alpha_per_m": [
+      0.7,
+      2.0
+    ],
+    "r_delta_dot": [
+      30.0,
+      300.0
+    ]
+  },
+  "parameter_rate_limits": {
+    "beta_m_s": 4.0,
+    "alpha_per_m_s": 2.0,
+    "log_r_per_s": 1.0
+  },
+  "fixed_acceleration_weight": 1000.0,
+  "success": {
+    "A_lateral_m": 0.15,
+    "A_heading_deg": 5.0,
+    "G_long_m": 0.05,
+    "G_lat_m": 0.05,
+    "G_heading_deg": 2.0,
+    "G_speed_m_s": 0.05,
+    "G_hold_s": 3.0,
+    "deadline_s": 90.0
+  },
+  "vehicle_limits": {
+    "speed_m_s": 2.5,
+    "delta_rad": 0.6,
+    "a_m_s2": 5.0,
+    "delta_rate_rad_s": 1.0,
+    "tolerance": 0.001
+  },
+  "a_modes": [
+    "external",
+    "ocp_gate"
+  ],
+  "gate_encoding": "Historical four inequalities: .10+.4*l^2 +/- n, rad(3)+.25*l^2 +/- wrapped_yaw >=0; no stop; persistent, unchanged; separately audited.",
+  "training_default_a_mode": "ocp_gate",
+  "train_not_started": true,
+  "notes": [
+    "All official Python and old reports preserved.",
+    "Simulation clock replaces parameter-refresh and violation-check timing in adapter; math and solver options unchanged.",
+    "Original soft corridor costs remain soft; full rectangle audited independently.",
+    "Generated missions require constructive delayed-original-plant witness including A/G order before admitted to training.",
+    "Paper tasks excluded from training; historical paper scenarios are regression, not blind tests."
+  ]
+}
