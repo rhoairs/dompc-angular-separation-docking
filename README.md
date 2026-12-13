@@ -1,5 +1,7 @@
 # Dynamic Objective MPC with Stabilized Angular Separation and Predictive Replanning for Cluttered Docking
 
+[![DOI](https://zenodo.org/badge/github/1494937671.svg)](https://doi.org/10.5281/zenodo.25153825)
+
 Xinyuan Yang, Gengshen Cui — Guilin University of Electronic Technology, Guilin 541004, China
 
 This repository reproduces the simulations for the accompanying manuscript. Full Proposed extends Dynamic Objective MPC (DOMPC) with an angular parameterization of vehicle–obstacle separation, a dynamic angle trust region, and rectangular support-function constraints for nearby walls. The controller uses its 70-step prediction to detect potential contact and loss of progress. It then searches for a local path with a Dial-bucket Dijkstra distance field, Hybrid A*, and Reeds–Shepp connections. An accepted path enters the same MPC instance after a deterministic delay of three control cycles.
@@ -107,10 +109,11 @@ Each run records a CARLA log, frame telemetry, metrics, and the scene objects. T
 ```bibtex
 @misc{yang2026dompc,
   author = {Yang, Xinyuan and Cui, Gengshen},
-  title = {Dynamic Objective MPC with Stabilized Angular Separation and Predictive Replanning for Cluttered Docking},
+  title = {Dynamic Objective {MPC} with Stabilized Angular Separation and Predictive Replanning for Cluttered Docking},
   year = {2026},
   note = {Under review / Code release},
-  doi = {ZENODO_DOI}
+  doi = {10.5281/zenodo.25153825}
+  url = {https://doi.org/10.5281/zenodo.25153825}
 }
 ```
 
